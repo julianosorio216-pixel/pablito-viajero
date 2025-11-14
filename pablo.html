@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://kit.fontawesome.com/a2e0c4a50b.js" crossorigin="anonymous"></script>
+    <style>
+        /*define el estilo base del sitio web */
+        body{
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #8e8b8b;
+            color: #010101;
+            font-size: 20px;
+        }
+        .pablo{
+            width: 100%;
+            height:80vh;
+            object-fit: cover;
+            border-radius: 10px;
+            
+        }
+        header{
+            text-align: center;
+            padding: 20px;
+            background-color: #4e4b4b;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            background-image: url('fondo-pablo.jpg');
+        }
+
+        main{
+            padding: 20px;
+            max-width: 800px;
+            margin: auto;
+        }
+        h2{
+            color: #007bff;
+        }
+        section{
+            margin-bottom: 30px;
+            background-origin: padding-box;
+
+        }
+        
+        .galeria{
+            display: grid;
+            gap: 10px;
+            grid-template-columns: 400px;
+            
+
+        }
+        .galeria img{
+            width: 100%;
+            height: 100%;
+            border-radius: 12px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .redes a{
+            text-decoration: none;
+        }
+
+        footer{
+            text-align: center;
+            padding: 10px;
+            background-color: #070707;
+            box-shadow: 0 -2px 4px rgba(250, 249, 249, 0.1);
+            font-size: 25px;
+            color: #ffffff;
+        }
+        
+
+@media (max-width: 768px) {
+
+            .pablo {
+                height: 20vh;
+
+            }
+
+            header h1 {
+                font-size: 1.8rem;
+            }
+
+            .galeria {
+                grid-template-columns: 1fr;
+            }
+
+            header img {
+                width: 120px;
+            }
+
+            section {
+                padding: 15px;
+            }
+
+            body {
+                font-size: 15px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            header {
+                padding: 30px 10px;
+            }
+
+            header h1 {
+                font-size: 1.5rem;
+            }
+
+            header p {
+                font-size: 16px;
+            }
+
+            main {
+                padding: 0 10px;
+            }
+
+            .galeria img {
+                border-radius: 8px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src ="pablo-imhoff.jpeg" alt="pabloimhoff" class="pablo">
+        <h2>Pablo Imhoff "Pablito Viajero"</h2>
+        <p><strong>creador de contenido y  del proyecto Alaska y amante de la aventura</strong></p>
+    </header>
+
+    <main>
+        <section>
+        
+            <h2>Sobre Pablito Viajero</h2>
+            
+            <p><strong>
+            Es un argentino que vendio todo hace 4 años para viajar en moto y quiere unir Ushuaia con Alaska.
+           </strong> </p>
+           <p>A sus 27 años dejo su trabajo y su departamento vendio todo y se embarco en un viaje en moto.
+            pablo imhoff era un laboratorista que trabajaba de lunes a viernes de 9 a 14:30 en Rosario.
+            Tenia un muy buen sueldo y un departamento. estaba tan comodo que podria haberse dicho que su vida era perfecta.
+            exepto por una cosa: no era feliz.
+           </p>
+        </section>
+
+        <section>
+            <h2>Su Proyecto Alaska</h2>
+            <p>
+            En el 2020 emprendio un nuevo viaje <strong>"Proyecto Alaska"</strong>, Pablo Imhoff o como lo conocen por sus redes sociales y videos en youtube.<strong>"Pablito Viajero</strong> partio desde su ciudad natal hasta ushuaia en moto.
+            desde alli comenzo su travesia hacia el norte con el objetivo de llegar a Alaska.
+            El objetivo de este proyecto es inspirar a otros a seguir sus sueños y demostrar que con determinacion y coraje, todo es posible.
+            Pablo Viaja solo bueno realmente no viaja con su moto una Honda C90-Econo Power que es su compañera de aventuras.
+            Cariñosamente llamada  "la Econo".
+            Pablo llego a Alaska en julio de 2025, compeltando un viane de mas de cinco años en moto desde argentina su travesia de unos 50.000 km
+            </p>
+        </section>
+
+        <section class="galeria">
+            <h2>Galería</h2>
+            <img src="pablito-viajer.jpg"  alt="Pablo en Alaska"class="imagen1">
+            <img src="imhoff.jpg" alt="Pablo con su moto" class="imagen2">
+            <img src="pablito.avif" alt="Econo Power" class="imagen3">
+        </section>
+
+        <section>
+            <h2>Paise Que Recorrio</h2>
+            <p>
+            Durante su viaje, Pablo ha recorrido varios países de América Latina y Norteamérica.
+            Algunos de los países que ha visitado incluyen Argentina, Chile, Perú, Ecuador, Colombia, Panamá, Costa Rica, Nicaragua, Honduras, El Salvador, Guatemala, México, Estados Unidos y Canadá.
+            En cada país, Pablo ha experimentado diferentes culturas, paisajes y desafíos.</p>
+        </section>
+
+        <section>
+            <h2>Es Mi Inspiracion</h2>
+            <p>
+            Pablo Imhoff es una inspiracion para muchos, incluyendo a mi. Su valentia y determinacion para seguir sus sueños es admirable.
+            Me ha enseñado que no importa cuan grande sea el sueño, con esfuerzo y dedicacion, todo es posible.
+            Su historia me motiva a perseguir mis propias pasiones y a no tener miedo de salir de mi zona de confort.
+            por que como dice pablo "la vida es una sola y hay que vivirla al maximo"
+            y asi como el lo hace yo tambien quiero hacerlo.es mi sueño viajar el en moto y conocer primero nuestro pais y luego el mundo
+            </p>  
+        </section>
+        <section class="redes">
+            <h2>Redes Sociales</h2>
+            <p>
+             📸 <strong>Instragam</strong> <a href ="https://www.instagram.com/imhoffpablo?igsh=MW01enB3Zm1mcGNuaQ==" target="_blank">@pabloimhoff</a><br>
+             🎥 <strong>Youtube</strong> <a href="https://www.youtube.com/@pabloimhoff" target="_blank">Pablo Imhoff</a><br>
+                
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Julian Esteban Ramirez — Página dedicada a Pablo Imhoff</p>
+    </footer>
+
+</body>
+</html>
